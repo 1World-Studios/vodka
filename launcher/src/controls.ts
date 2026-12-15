@@ -553,7 +553,7 @@ export const friendlyDescriptions: Record<string, string> = {
   resolution: '',
   frame_rate: '',
   upscaler: '',
-  upscaler_mode: '',
+  upscaler_mode: 'Auto selects Quality on Series S and Performance on Series X.',
   ray_reconstruction: 'Uses DLSS to reduce noise in reflections and lighting.',
   neural_rendering: 'Experimental DLSS 5 lighting and detail, off by default. Requires native Windows, a current driver and an active upscaler. Get Runtimes under System. RTX 50 uses NVIDIA-signed dlss/nvngx_dlssnr.dll. RTX 20/30/40 uses unsigned openNR dlss-nr-compat/nvngx_dlssnr.dll, verified by SHA-256. Reduces FPS and uses more VRAM.',
   neural_rendering_scale: 'At 25%, the model processes fewer pixels, but lighting and fine detail may look softer. Display resolution stays the same.',
@@ -763,15 +763,20 @@ export function allowsNative(profile: string, resolution: string, upscaler: stri
 }
 
 const renderScales = new Map([
-  ['default', 0.5], ['native', 1], ['ultra quality', 0.77], ['quality', 2 / 3],
+  ['native', 1], ['ultra quality', 0.77], ['quality', 2 / 3],
   ['balanced', 0.58], ['performance', 0.5], ['ultra performance', 1 / 3],
 ])
+
+export function defaultUpscalerMode(profile: string): string {
+  return profile === 'series-s' ? 'quality' : 'performance'
+}
 
 // Preview the requested size. F9 reports the actual dispatch after any backend fallback.
 export function renderDimensions(profile: string, resolution: string, mode: string, upscaler: string, nvidia: boolean): string {
   const output = outputSize(profile, resolution)
   const backend = upscaler === 'default' ? (nvidia ? 'dlss' : 'fsr') : upscaler
-  const effective = mode === 'native' && !allowsNative(profile, resolution, upscaler, nvidia) ? 'quality' : mode
+  const effective = mode === 'default' || mode === 'auto' ? defaultUpscalerMode(profile)
+    : mode === 'native' && !allowsNative(profile, resolution, upscaler, nvidia) ? 'quality' : mode
   const scale = renderScales.get(effective)
   if (!scale || !/^\d+x\d+$/.test(output) || !['dlss', 'fsr', 'xess'].includes(backend)) return ''
   const unit = backend === 'dlss' && scale === 1 ? 1 : 16
