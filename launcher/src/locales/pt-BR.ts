@@ -1,4 +1,13 @@
 export default {
+  "Approx. VRAM fit": "Uso estimado de VRAM",
+  "{0} / {1} GB usable": "{0} / {1} GB utilizáveis",
+  "Heavy VRAM": "Alto uso de VRAM",
+  "Trim to fit": "Reduzir o uso",
+  "Undo": "Desfazer",
+  "Graphics settings trimmed.": "Configurações gráficas reduzidas.",
+  "Estimated VRAM use meets or exceeds the usable budget of {0} GB.": "O uso estimado de VRAM atinge ou ultrapassa os {0} GB disponíveis.",
+  "At most {0} GB of VRAM headroom.": "Restam no máximo {0} GB de VRAM.",
+  "DLSS preset {0} is demanding on this GPU. Try preset K.": "A predefinição {0} do DLSS exige muito desta GPU. Experimente a predefinição K.",
   "Apply FSR preset": "Aplicar predefinição FSR",
   "Check setup again after changing the runner or paths.": "Verifique a configuração novamente após alterar a camada de compatibilidade ou os caminhos.",
   "Check the runner in System before playing.": "Verifique a camada de compatibilidade em Sistema antes de jogar.",

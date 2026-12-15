@@ -1,6 +1,15 @@
 // Traditional Chinese launcher translations.
 // Adapted from the Simplified Chinese catalog with OpenCC and Taiwan-specific wording.
 export default {
+  "Approx. VRAM fit": "預估顯示記憶體用量",
+  "{0} / {1} GB usable": "{0} / {1} GB 可用",
+  "Heavy VRAM": "顯示記憶體用量高",
+  "Trim to fit": "降低用量",
+  "Undo": "復原",
+  "Graphics settings trimmed.": "已調低圖形設定。",
+  "Estimated VRAM use meets or exceeds the usable budget of {0} GB.": "預估顯示記憶體用量達到或超過可用上限 {0} GB。",
+  "At most {0} GB of VRAM headroom.": "剩餘顯示記憶體最多為 {0} GB。",
+  "DLSS preset {0} is demanding on this GPU. Try preset K.": "DLSS 預設 {0} 對此顯示卡的負載較高。建議試用預設 K。",
   "Apply FSR preset": "套用 FSR 預設",
   "Check setup again after changing the runner or paths.": "變更相容層或路徑後請重新檢查設定。",
   "Check the runner in System before playing.": "開始遊戲前請在「系統」中檢查相容層。",

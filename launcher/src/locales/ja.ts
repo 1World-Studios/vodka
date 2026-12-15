@@ -1,6 +1,15 @@
 // Full Japanese (ja) launcher translations for VODKA.
 // English source text is the fallback and the lookup key. Keep numbered placeholders ({0}, {1}, ...) intact.
 export default {
+  "Approx. VRAM fit": "VRAM 使用量の目安",
+  "{0} / {1} GB usable": "{0} / {1} GB（使用可能）",
+  "Heavy VRAM": "VRAM 負荷大",
+  "Trim to fit": "使用量を抑える",
+  "Undo": "元に戻す",
+  "Graphics settings trimmed.": "グラフィック設定を軽くしました。",
+  "Estimated VRAM use meets or exceeds the usable budget of {0} GB.": "推定 VRAM 使用量が使用可能な {0} GB 以上です。",
+  "At most {0} GB of VRAM headroom.": "VRAM の空きは最大 {0} GB です。",
+  "DLSS preset {0} is demanding on this GPU. Try preset K.": "この GPU では DLSS プリセット {0} の負荷が高いため、プリセット K をお試しください。",
   "Apply FSR preset": "FSR プリセットを適用",
   "Check setup again after changing the runner or paths.": "互換レイヤーやパスを変更したら、セットアップをもう一度確認してください。",
   "Check the runner in System before playing.": "プレイする前に「システム」で互換レイヤーを確認してください。",

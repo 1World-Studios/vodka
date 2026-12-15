@@ -1,6 +1,15 @@
 // Full Korean (ko) launcher translations for VODKA.
 // English source text is the fallback and the lookup key. Keep numbered placeholders ({0}, {1}, ...) intact.
 export default {
+  "Approx. VRAM fit": "예상 VRAM 사용량",
+  "{0} / {1} GB usable": "{0} / {1} GB 사용 가능",
+  "Heavy VRAM": "VRAM 사용량 높음",
+  "Trim to fit": "사용량 줄이기",
+  "Undo": "실행 취소",
+  "Graphics settings trimmed.": "그래픽 설정을 낮췄습니다.",
+  "Estimated VRAM use meets or exceeds the usable budget of {0} GB.": "예상 VRAM 사용량이 사용 가능한 {0} GB 이상입니다.",
+  "At most {0} GB of VRAM headroom.": "남은 VRAM은 최대 {0} GB입니다.",
+  "DLSS preset {0} is demanding on this GPU. Try preset K.": "이 GPU에서 DLSS 프리셋 {0}의 부하가 높습니다. 프리셋 K를 사용해 보세요.",
   "Apply FSR preset": "FSR 프리셋 적용",
   "Check setup again after changing the runner or paths.": "호환성 계층이나 경로를 변경한 후 설정을 다시 확인하세요.",
   "Check the runner in System before playing.": "플레이하기 전에 시스템에서 호환성 계층을 확인하세요.",
